@@ -18,6 +18,11 @@ header {
 header .wrap { padding: 0; }
 h1 { margin: 0 0 6px; font-size: 34px; letter-spacing: -0.5px; }
 header p { margin: 0; opacity: 0.85; }
+header .get { margin-top: 18px; opacity: 1; }
+.store {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 22px;
+  background: #fff; color: var(--field-deep); font-weight: 600; text-decoration: none;
+}
 main { padding: 36px 0 64px; }
 h2 { margin: 32px 0 10px; font-size: 22px; }
 a { color: var(--link); }
